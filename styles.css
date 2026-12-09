@@ -6,20 +6,20 @@
 
 body{
     font-family: 'Times New Roman', Times, serif;
-    background-color: #4d7385;
-    color: #9511b6;
+    background-color: #8bdceb;
+    color: #171318;
     line-height: 1.6;
 }
 
 
-.conteiner{
+.container{
     max-width: 960px;
     margin: 0 auto ;
     padding: 0 20px;
 }
 
 .hero{
-    background-color: rgb(86, 90, 30);
+    background-color: rgb(230, 115, 49);
     color: white;
     padding: 72px 0 ;
     align-items: center;
@@ -39,5 +39,86 @@ body{
 }
 
 .hero a{
-    color: bisque;
+    color: rgb(255, 255, 255);
 }
+
+.btn{
+    display: inline-block;
+    color:white;
+    background-color: #0b991e;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 28px;
+    border-radius: 12px;
+
+
+}
+
+.btn:hover{
+    background-color:#20c035 ;
+    color: rgb(202, 195, 195);
+
+}
+
+.section{
+    padding: 48px 0;
+}
+.section h2{
+    font-size: 28px;
+    margin-bottom: 24px;
+    color: rgb(32, 32, 48);
+}
+
+.cards{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+.card{
+    flex: 1;
+    min-width: 240px;
+    background-color: rgb(59, 182, 155);
+    border: 2px solid rgb(101, 209, 186);
+    border-radius: 14px;
+    padding: 22px;
+
+}
+
+.card h3{
+    color: rgb(165, 31, 170);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+.commands-list{
+    list-style: none;
+    background-color: rgb(59, 182, 155);
+    border: 2px solid rgb(59, 182, 155);
+    border-radius: 14px;
+    padding: 24px;
+
+}
+
+.commands-list li{
+    padding: 10px 0;
+    border-bottom: 1px solid #EDE7FA;
+
+}
+
+.commands-list li:last-child{
+    border-bottom: none;
+
+}
+
+.footer{
+    background-color: rgb(48, 11, 48);
+    color: white;
+    text-align: center;
+    padding: 24px 0;
+    margin-top: 36px;
+    font-size: 20px;
+}
+
+
+
