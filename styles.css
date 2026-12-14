@@ -121,4 +121,65 @@ body{
 }
 
 
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background-color: #301030;
+    padding: 18px 0;
+}
+
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: orange;
+}
+
+
+.chat {
+    background-color: white;
+    padding: 24px;
+    border-radius: 14px;
+}
+
+.message {
+    max-width: 80%;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.student {
+    background-color: #EDE7FA;
+    border-left: 4px solid purple;
+}
+
+.bot {
+    background-color: #D5F3E6;
+    border-left: 4px solid green;
+    margin-left: auto;
+}
+
 
