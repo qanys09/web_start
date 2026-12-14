@@ -126,7 +126,7 @@ html {
 }
 
 .navbar {
-    background-color: #301030;
+    background-color: rgb(48, 11, 48);;
     padding: 18px 0;
 }
 
@@ -134,7 +134,7 @@ html {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
+   
 }
 
 .logo {
@@ -145,7 +145,8 @@ html {
 
 .nav-links {
     display: flex;
-    gap: 20px;
+    gap: 24px;
+    justify-content: left;
 }
 
 .nav-links a {
@@ -159,7 +160,7 @@ html {
 
 
 .chat {
-    background-color: white;
+    background-color: rgb(65, 209, 214);
     padding: 24px;
     border-radius: 14px;
 }
@@ -172,14 +173,18 @@ html {
 }
 
 .student {
-    background-color: #EDE7FA;
-    border-left: 4px solid purple;
+    background-color: #9c87c9;
+    
 }
 
 .bot {
-    background-color: #D5F3E6;
-    border-left: 4px solid green;
+    background-color: #4cbb8b;
+  
     margin-left: auto;
 }
 
 
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
